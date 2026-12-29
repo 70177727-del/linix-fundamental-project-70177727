@@ -1,0 +1,15 @@
+GITHUB UPLOAD — QUICK STEPS
+
+1. Open https://github.com and sign in to your own account.
+2. Click the + button (top-right) > New repository.
+3. Repository name: linux-fundamentals-project-70177727
+4. Choose Private or Public as your instructor requires. Do not add a README, .gitignore, or license (these are already in this project).
+5. Click Create repository.
+6. Upload the CONTENTS of this project folder (site, scripts, evidence, Dockerfile, .dockerignore, .gitignore, README.md, and the report PDF) using Add file > Upload files, then Commit changes.
+7. Copy the repository URL and share it with your instructor.
+
+IMPORTANT:
+- Never upload your AWS .pem key, password, access key, or .env secrets.
+- The assignment asks for at least 5 meaningful commits spread over the week. One upload commit does not satisfy that requirement. Make genuine commits as you complete each stage; do not invent backdated commits.
+- Add genuine screenshots and command outputs to evidence/. Do not fabricate EC2, Docker, firewall, cron, or Lynis evidence.
+- A GitHub repository is not the same as a live AWS deployment. Follow README.md for EC2 deployment and keep the website running for viva.

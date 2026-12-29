@@ -1,0 +1,7 @@
+.pem
+*.pem
+.env
+*.log
+__pycache__/
+.DS_Store
+evidence/private/
